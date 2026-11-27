@@ -33,3 +33,6 @@ spotify.com
 scdn.co
 moonshot.cn
 z.ai
+
+layer.ae
+synteq.com

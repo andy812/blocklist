@@ -11,5 +11,43 @@ googleapis.com
 in.it-center.uz
 
 cline.bot
+prompts.chat
+prompts-chat-space.fra1.digitaloceanspaces.com
+dn1.wiro.ai
+gatekeeperconsent.com
+www.ezojs.com
+raw.githubusercontent.com
 
+www.byteplus.com
 
+​www.airbnb.ru
+airbnb.ru
+airbnb.com
+muscache.com
+braintreegateway.com
+
+meduza.io
+solscan.io
+rabby.io
+phantom.app
+raydium.io
+pancake.xyz
+reown.com
+spot.uz
+bedroomproducersblog.com
+renoise.com
+amnezia.org
+scaleway.com
+duckdns.org
+
+searx.party
+searx.tiekoetter.com
+searx.ninja
+
+spotify.com
+scdn.co
+moonshot.cn
+z.ai
+
+layer.ae
+synteq.com

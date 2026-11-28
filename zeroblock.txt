@@ -32,7 +32,7 @@ rabby.io
 phantom.app
 raydium.io
 pancake.xyz
-pancakeswap.finance/
+pancakeswap.finance
 reown.com
 spot.uz
 bedroomproducersblog.com

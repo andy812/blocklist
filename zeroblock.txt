@@ -40,15 +40,15 @@ renoise.com
 amnezia.org
 scaleway.com
 duckdns.org
-
-searx.party
-searx.tiekoetter.com
-searx.ninja
-
+rutracker.org
 spotify.com
 scdn.co
 moonshot.cn
 z.ai
+
+searx.party
+searx.tiekoetter.com
+searx.ninja
 
 layer.ae
 synteq.com

@@ -17,6 +17,7 @@ dn1.wiro.ai
 gatekeeperconsent.com
 www.ezojs.com
 raw.githubusercontent.com
+grafana.net
 
 www.byteplus.com
 
